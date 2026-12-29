@@ -28,13 +28,21 @@ Senior Software Engineer at **VCA Software** in Toronto. I ship .NET/Blazor prod
 
 | Project | What it is |
 | --- | --- |
-| **[MyPortfolio](https://github.com/UmaisNisar/MyPortfolio)** | This portfolio — cinematic, animation-heavy, 100% static frontend · [live ↗](https://myportfolio-coral-nu-32.vercel.app) |
-| **[macronaut](https://github.com/UmaisNisar/macronaut)** | AI nutrition PWA — describe meals in plain English, Gemini works out the macros; Supabase auth, zero-config solo mode · [live ↗](https://macronaut-lemon.vercel.app) |
+| **[InvestAdvisor](https://demo.investadvisor.space)** | Investment research and daily-plan app in Blazor — an LLM proposes, server-side rules enforce the policy · [try the demo ↗](https://demo.investadvisor.space) |
 | **[finsight](https://github.com/UmaisNisar/finsight)** | AI finance analyzer — reads bank statements from Gmail, explains where the money goes; the AI never does the math (.NET 10, React 19) · [live ↗](https://finsightmax.duckdns.org) |
+| **[distro-ledger](https://github.com/UmaisNisar/distro-ledger)** | Multi-tenant sales and receivables app for distribution companies (.NET 10, React 19, PostgreSQL) · [live ↗](https://distroledger.vercel.app) |
+| **[palate-passport](https://github.com/UmaisNisar/palate-passport)** | Restaurant discovery with a collectible culinary passport (.NET, React, PostgreSQL) · [live ↗](https://palate-passport-app.vercel.app) |
+| **[orbit](https://github.com/UmaisNisar/orbit)** | A short daily brief of world, tech and culture news (.NET 10, Next.js 16) · [live ↗](https://orbit-brief.vercel.app) |
+| **[afield](https://afield-pink.vercel.app)** | iPhone-first PWA for finding things to do in Toronto, with a .NET ingestion pipeline · [live ↗](https://afield-pink.vercel.app) |
+| **[even](https://even-lac.vercel.app)** | Split costs with friends and settle up (Next.js 16, PostgreSQL) · [live ↗](https://even-lac.vercel.app) |
+| **[homefund](https://github.com/UmaisNisar/homefund)** | Shared house-savings PWA for two people (Next.js, Supabase) · [live ↗](https://homefund-six.vercel.app) |
+| **[ember-gym](https://github.com/UmaisNisar/ember-gym)** | Offline-first gym companion that AI assistants can read and manage over MCP (React, Cloudflare Workers) · [try the demo ↗](https://ember-gym.aurora-hunt.workers.dev/?demo=1) |
+| **[aurora](https://github.com/UmaisNisar/aurora)** | Tells southern Ontario whether tonight's aurora is worth the drive, where to go and when to leave (React, Cloudflare Workers) · [live ↗](https://aurora.aurora-hunt.workers.dev) |
+| **[macronaut](https://github.com/UmaisNisar/macronaut)** | AI nutrition PWA — describe meals in plain English, Gemini works out the macros · [live ↗](https://macronaut-lemon.vercel.app) |
 | **[fpl-autopilot](https://github.com/UmaisNisar/fpl-autopilot)** | One-button FPL decision engine — deterministic expected-points model, Gemini only explains · [live ↗](https://fpl-autopilot-seven.vercel.app) |
-| **[dojo-sequence](https://github.com/UmaisNisar/dojo-sequence)** | Structured Tekken 8 training curriculum — learn → drill → pass → unlock, with patch-aware frame data · [live ↗](https://dojo-sequence.vercel.app) |
-| **[InvestAdvisor](https://github.com/UmaisNisar/InvestAdvisor)** | Personal AI investment advisor — LLM analysis over a factor-model screener, multi-currency, free-tier data only · [try the demo ↗](https://demo.investadvisor.space) |
-| **[TandooriTasteWebsite](https://github.com/UmaisNisar/TandooriTasteWebsite)** | Restaurant site + full self-serve CMS (Next.js 14, Prisma, NextAuth) · [live ↗](https://tandoori-taste-website.vercel.app) |
+| **[dojo-sequence](https://github.com/UmaisNisar/dojo-sequence)** | Structured Tekken 8 training curriculum for 11 characters — learn → drill → unlock, with patch-aware frame data · [live ↗](https://dojo-sequence.vercel.app) |
+| **[netprobe_lite](https://github.com/UmaisNisar/netprobe_lite)** | Netprobe Desktop — home internet quality monitor in the system tray (Electron port of an open-source tool) · [download ↗](https://github.com/UmaisNisar/netprobe_lite/releases/latest) |
+| **[MyPortfolio](https://github.com/UmaisNisar/MyPortfolio)** | My portfolio — cinematic, animation-heavy, 100% static frontend · [live ↗](https://myportfolio-coral-nu-32.vercel.app) |
 
 <br />
 
